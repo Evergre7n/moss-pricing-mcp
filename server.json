@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "online.moss/moss-pricing-mcp",
+  "title": "MOSS Public Pricing & Models",
+  "description": "Read-only public MCP server for MOSS live models, pricing, cost estimates, and service status.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.moss.online",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "moss-pricing-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

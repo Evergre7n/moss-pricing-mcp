@@ -1,0 +1,47 @@
+{
+  "name": "moss-pricing-mcp",
+  "version": "1.0.0",
+  "mcpName": "online.moss/moss-pricing-mcp",
+  "description": "Read-only public MCP server for MOSS live models, pricing, cost estimates, and service status.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "MOSS",
+  "homepage": "https://www.moss.online",
+  "bin": {
+    "moss-pricing-mcp": "./bin/moss-pricing-mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/server.mjs",
+    "./client": "./src/client.mjs",
+    "./tools": "./src/tools.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "README_EN.md",
+    "LICENSE",
+    "server.json",
+    "glama.json",
+    "Banthropic-1.0.zh-CN.txt",
+    "NOTICES.txt"
+  ],
+  "scripts": {
+    "start": "node ./bin/moss-pricing-mcp.mjs",
+    "test": "node ./tests/test_mcp.mjs",
+    "test:live": "node ./tests/live_contract_check.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "moss",
+    "pricing",
+    "models",
+    "cost-estimator",
+    "read-only"
+  ],
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {}
+}

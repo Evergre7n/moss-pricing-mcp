@@ -1,0 +1,8 @@
+moss-pricing-mcp (bin/, src/, tests/, validate_package.py, README.md, README_EN.md, server.json, glama.json)
+MOSS
+Copyright (c) 2026 MOSS
+
+权利人将以上明确列出的内容按 Banthropic 1.0 授权（SPDX 自定义引用：LicenseRef-Banthropic-1.0）。
+完整许可随附于 LICENSE（英文正本）与 Banthropic-1.0.zh-CN.txt（中文正本，两者同等作准）。
+The rights holder licenses the explicitly listed content above under Banthropic 1.0.
+Full terms are included in LICENSE (English authoritative text) and Banthropic-1.0.zh-CN.txt (Chinese authoritative text).
